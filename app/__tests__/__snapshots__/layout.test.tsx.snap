@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`RootLayout Snapshot Testing should match snapshot 1`] = `
+<html
+  lang="en"
+>
+  <body
+    class="mocked-inter-font"
+  >
+    <div>
+      Test Content
+    </div>
+  </body>
+</html>
+`;
