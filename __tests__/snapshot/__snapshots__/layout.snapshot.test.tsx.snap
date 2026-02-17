@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Layout Snapshots body element snapshot remains consistent 1`] = `
+<body
+  class="className"
+>
+  <div>
+    Test
+  </div>
+</body>
+`;
+
+exports[`Layout Snapshots html element snapshot remains consistent 1`] = `
+<html
+  lang="en"
+>
+  <body
+    class="className"
+  >
+    <div>
+      Test
+    </div>
+  </body>
+</html>
+`;
+
+exports[`Layout Snapshots matches snapshot with children 1`] = `
+<div>
+  <html
+    lang="en"
+  >
+    <body
+      class="className"
+    >
+      <div>
+        Test Content
+      </div>
+    </body>
+  </html>
+</div>
+`;
